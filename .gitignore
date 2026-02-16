@@ -1,0 +1,17 @@
+# Hytale runtime data
+Hytale_Shop/
+
+# Node modules (if docs site is ever built locally)
+node_modules/
+
+# Build output
+.next/
+out/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Original zip archive
+*.zip

@@ -1,0 +1,20 @@
+{
+  "Group": "JoelMods",
+  "Name": "JoelArmourPack",
+  "Version": "1.0.0",
+  "Description": "A packge to help Joel do better",
+  "Authors": [
+    {
+      "Name": "Jamie",
+      "Email": "jamie@freelygive.org.uk",
+      "Url": ""
+    }
+  ],
+  "Website": "",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "LoadBefore": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "SubPlugins": []
+}
