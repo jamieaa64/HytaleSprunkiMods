@@ -6,9 +6,9 @@
   "Categories": ["Blocks.Structural"],
   "Icon": "Icons/ItemsGenerated/SprunkiMods_SprunkiStatues_FunBot.png",
   "IconProperties": {
-    "Scale": 0.4,
+    "Scale": 0.28,
     "Rotation": [22.5, 45.0, 22.5],
-    "Translation": [0.0, -20.0]
+    "Translation": [0.0, -42.0]
   },
   "BlockType": {
     "Material": "Solid",
@@ -23,7 +23,6 @@
     ],
     "HitboxType": "Statue_Full",
     "Flags": {},
-    "AmbientSoundEventId": "SFX_Sprunki_FunBot_Loop",
     "BlockSoundSetId": "Stone",
     "BlockParticleSetId": "Stone",
     "VariantRotation": "NESW",
@@ -34,7 +33,50 @@
     },
     "Support": {
       "Down": [{ "FaceType": "Full" }]
+    },
+    "InteractionHint": "server.interactionHints.turnoff",
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "ChangeState",
+            "Changes": {
+              "default": "Off",
+              "Off": "On",
+              "On": "Off"
+            }
+          }
+        ]
+      }
+    },
+    "State": {
+      "Definitions": {
+        "On": {
+          "AmbientSoundEventId": "SFX_Sprunki_FunBot_Loop",
+          "Light": { "Color": "#eee" }
+        },
+        "Off": {
+          "InteractionHint": "server.interactionHints.turnon",
+          "AmbientSoundEventId": null,
+          "Light": null
+        }
+      }
     }
+  },
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Ore_Copper",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "Furniture_Bench",
+        "Type": "Crafting",
+        "Categories": ["Furniture_Misc"]
+      }
+    ]
   },
   "Tags": {
     "Type": ["Furniture"]
