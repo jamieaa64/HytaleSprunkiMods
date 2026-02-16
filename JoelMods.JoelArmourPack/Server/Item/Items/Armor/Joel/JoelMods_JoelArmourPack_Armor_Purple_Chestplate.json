@@ -1,0 +1,38 @@
+{
+  "TranslationProperties": {
+    "Name": "items.JoelMods_JoelArmourPack_Armor_Purple_Chestplate.name",
+    "Description": "items.JoelMods_JoelArmourPack_Armor_Purple_Chestplate.description"
+  },
+  "Quality": "Legendary",
+  "ItemLevel": 99,
+  "PlayerAnimationsId": "Block",
+  "Categories": ["Items.Armors"],
+  "Icon": "Icons/ItemsGenerated/JoelMods_JoelArmourPack_Armor_Purple_Chestplate.png",
+  "IconProperties": {
+    "Scale": 0.5,
+    "Rotation": [22.5, 45.0, 22.5],
+    "Translation": [0.0, -3.0]
+  },
+  "Model": "Items/Armors/JoelMods_JoelArmourPack/Chest.blockymodel",
+  "Texture": "Items/Armors/JoelMods_JoelArmourPack/Chest_Texture.png",
+  "Interactions": {
+    "Primary": { "Interactions": [{ "Type": "EquipItem" }] },
+    "Secondary": { "Interactions": [{ "Type": "EquipItem" }] }
+  },
+  "Armor": {
+    "ArmorSlot": "Chest",
+    "BaseDamageResistance": 0.95,
+    "CosmeticsToHide": ["Overtop", "Undertop"],
+    "DamageResistance": {
+      "Physical": [{ "Amount": 50, "CalculationType": "Additive" }],
+      "Projectile": [{ "Amount": 50, "CalculationType": "Additive" }]
+    },
+    "StatModifiers": {
+      "Health": [{ "Amount": 300, "CalculationType": "Additive" }]
+    }
+  },
+  "MaxDurability": 6000,
+  "DurabilityLossOnHit": 1,
+  "ResourceTypes": [{ "Id": "Salvage_Iron" }],
+  "Tags": { "Type": ["Armor"], "Family": ["Purple"] }
+}

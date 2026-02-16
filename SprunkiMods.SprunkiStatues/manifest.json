@@ -1,0 +1,14 @@
+{
+  "Group": "SprunkiMods",
+  "Name": "SprunkiStatues",
+  "Version": "1.0.0",
+  "Description": "Interactive Sprunki character statues that play music",
+  "Authors": [{"Name": "Jamie", "Email": "jamie@freelygive.org.uk", "Url": ""}],
+  "Website": "",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "LoadBefore": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": true,
+  "SubPlugins": []
+}

@@ -1,0 +1,45 @@
+{
+  "TranslationProperties": {
+    "Name": "items.SprunkiMods_SprunkiStatues_FunBot.name"
+  },
+  "PlayerAnimationsId": "Block",
+  "Categories": ["Blocks.Structural"],
+  "Icon": "Icons/ItemsGenerated/SprunkiMods_SprunkiStatues_FunBot.png",
+  "IconProperties": {
+    "Scale": 0.4,
+    "Rotation": [22.5, 45.0, 22.5],
+    "Translation": [0.0, -20.0]
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/Models/Sprunkis/FunBot.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Textures/Sprunkis/FunBot_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "HitboxType": "Statue_Full",
+    "Flags": {},
+    "AmbientSoundEventId": "SFX_Sprunki_FunBot_Loop",
+    "BlockSoundSetId": "Stone",
+    "BlockParticleSetId": "Stone",
+    "VariantRotation": "NESW",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks"
+      }
+    },
+    "Support": {
+      "Down": [{ "FaceType": "Full" }]
+    }
+  },
+  "Tags": {
+    "Type": ["Furniture"]
+  },
+  "Scale": 0.6,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "MaxStack": 1
+}
